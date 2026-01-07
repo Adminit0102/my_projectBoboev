@@ -1,0 +1,95 @@
+body {
+    font-family: 'Roboto', sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    width: 80%;
+    margin: 20px auto;
+    background: #fff;
+    padding: 20px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    display: grid;
+    grid-template-columns: 200px 1fr;
+    grid-gap: 20px;
+}
+
+.header-section {
+    grid-column: 1 / -1;
+    display: flex;
+    align-items: center;
+    border-bottom: 2px solid #eee;
+    padding-bottom: 20px;
+}
+
+.profile-pic img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-right: 20px;
+}
+
+.header-info h1 {
+    margin: 0 0 10px;
+    color: #000;
+}
+
+.contacts p {
+    margin: 0;
+    font-size: 0.9em;
+}
+
+.section-block {
+    display: contents; /* Allows children to flow into grid without extra div */
+}
+
+.section-title {
+    grid-column: 1 / 2;
+    background-color: #f4f4f4;
+    padding: 10px;
+    text-transform: uppercase;
+    font-size: 1.1em;
+    font-weight: 700;
+    color: #555;
+    align-self: start;
+}
+
+.section-content {
+    grid-column: 2 / 3;
+    padding: 10px 0;
+}
+
+.experience-item, .education-item {
+    display: flex;
+    margin-bottom: 15px;
+}
+
+.exp-dates, .edu-dates {
+    flex-basis: 120px;
+    font-size: 0.9em;
+    color: #777;
+    margin-right: 20px;
+}
+
+.exp-details h3, .edu-details h3 {
+    margin: 0 0 5px;
+    color: #000;
+}
+
+.exp-details ul {
+    padding-left: 20px;
+    margin: 0;
+}
+
+.exp-details li {
+    margin-bottom: 5px;
+}
+
+.section-content p {
+    margin: 0 0 10px;
+}
